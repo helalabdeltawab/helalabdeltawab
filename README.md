@@ -1,59 +1,44 @@
+# 👋 Hello, I'm Helal Abdeltawab!
 
-# 👋 Hello, I'm Helal Shaaban!
-
-Welcome to my GitHub profile! I’m a passionate **Senior Software Engineer** with over 5 years of experience specializing in backend development with a strong focus on **Java**, **Spring Boot**, **Microservices**, and **Cloud Technologies**. I thrive on solving complex problems and creating efficient, scalable software solutions.
+I'm a **Senior Software Engineer** with 8 years of experience building secure backend systems in **Java** and **Spring Boot**. I specialize in **microservices**, **event-driven integration**, **identity and access management**, and moving legacy systems to modern platforms.
 
 ## 🚀 About Me
 
-- 🎓 **Education**: Bachelor’s degree in Computer Science
-- 🌍 **Location**: Currently based in Cairo, Egypt, and open to international opportunities
-- 💼 **Experience**: Extensive experience in software engineering, working with both multinational and regional companies, especially in fintech and telecom sectors.
-- 🔍 **Looking For**: Opportunities to work on challenging backend and cloud infrastructure projects, particularly within innovative tech environments
+- 🎓 **Education**: Bachelor's degree in Computer Science, Helwan University
+- 🌍 **Location**: Riyadh, Saudi Arabia
+- 💼 **Experience**: Government, insurance, fintech and logistics platforms
+- 🗣️ **Languages**: Arabic (native), English (fluent)
+
+## 🏗️ Selected Work
+
+- Building backend services and Keycloak-based security for a large Command & Control Centre (CCC) platform
+- Built 15+ Spring Boot microservices that replaced legacy government systems
+- Designed 30+ business processes on Camunda 8 with BPMN and DMN
+- Migrated major platforms from Oracle to PostgreSQL in phases
+- Cut build times from about 16 minutes to 2–3 minutes by moving from Maven to Gradle
+- Improved response times by 25% on critical services through query tuning
 
 ## 💡 Skills & Technologies
 
-### Programming Languages:
-- **Java** (expert)
-- **JavaScript** (familiar)
-- **Python** (familiar)
-
-### Frameworks & Libraries:
-- **Spring Boot**: For building microservices and RESTful APIs
-- **Spring Cloud**: For distributed systems and microservices architecture
-- **JUnit & Mockito**: For testing
-
-### Databases:
-- **SQL**: Oracle, MySQL, PostgreSQL
-- **NoSQL**: MongoDB, Redis
-
-### DevOps & Cloud:
-- **AWS**: Extensive experience in deploying and managing services
-- **Docker & Kubernetes**: For containerization and orchestration
-- **CI/CD**: Experience with Jenkins and Nexus for continuous integration and deployment
-
-### Other Tools & Practices:
-- **Kafka**: For message queuing and event streaming
-- **ELK Stack**: For logging and monitoring
-- **Git, GitHub, Bitbucket**: Version control
-- **Agile Methodologies**: Strong background in Agile and Scrum
+- **Languages & Frameworks**: Java (8–21), Spring Boot, Spring Security, Spring Batch, JPA/Hibernate
+- **Architecture & Integration**: Microservices, REST, SOAP, OpenAPI, IBM API Connect
+- **Messaging**: Apache Kafka, AWS SQS/SNS
+- **Workflow & Rules**: Camunda 8 (Zeebe, BPMN, DMN), Drools
+- **Security & Identity**: Keycloak, OAuth2, OIDC, JWT
+- **Databases**: Oracle, PostgreSQL, Redis, DynamoDB
+- **Cloud & DevOps**: Docker, Kubernetes, AWS, OCI, GitLab CI/CD, Jenkins
+- **Observability**: ELK, Prometheus, Grafana
+- **Testing**: JUnit, Mockito
+- **AI-Assisted Development**: Claude Code, GitHub Copilot
 
 ## 🌱 Currently Learning
 
-- **Advanced DevOps** practices and tools
-- **Kotlin**: Expanding my language proficiency
-- **System Design**: Enhancing my architectural skills for large-scale applications
-
-## 📈 Career Goals
-
-I am passionate about contributing to high-impact projects and continuously improving my technical skills. My goal is to work in environments that foster innovation and collaboration, allowing me to apply my technical skills to meaningful and challenging projects.
+- **IBM DataPower Gateway**: Securing APIs with JWT validation and mutual TLS
+- **Generative AI**: IBM Generative AI Engineering Professional Certificate
 
 ## 📫 Contact Me
 
-Feel free to reach out if you’re interested in collaborating, discussing new opportunities, or sharing knowledge!
+I'm always happy to talk about Java, backend architecture and API security.
 
 - **Email**: [helal.shaban@outlook.com](mailto:helal.shaban@outlook.com)
-- **LinkedIn**: [linkedin.com/in/helalshaaban/](https://linkedin.com/in/helalshaaban/)
-
-## 🌐 Let’s Connect
-
-I’m always open to connecting with fellow developers, tech enthusiasts, or anyone interested in software engineering and innovation. Whether it's a discussion on Java, cloud technologies, or the latest in DevOps, I’m excited to connect!
+- **LinkedIn**: [linkedin.com/in/helalabdeltawab](https://linkedin.com/in/helalabdeltawab)
